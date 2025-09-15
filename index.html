@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="./styles.css" rel="stylesheet">
+    <link href="./button.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <section id="NAVBAR">
+        <nav class="navbar navbar-expand-md shadow-sm position-sticky top-0 w-100 p-0" style="background-color: white;">
+            <div class="container-fluid position-relative custom-padding">
+
+                <div class="blue-clip position-absolute start-0 top-0 h-100"></div>
+
+                <div class="d-flex align-items-center w-100 position-relative">
+                    <a class="navbar-brand d-flex align-items-center fw-bold" href="#HOME">
+                        <img src="./Assets/logo.png" alt="Logo" width="40" height="40" class="me-2">
+                        MECHANIC
+                    </a>
+
+                    <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+
+                <div class="collapse navbar-collapse justify-content-end mt-2 mt-md-0" id="navbarNav">
+                    <ul class="navbar-nav align-items-center gap-3">
+                        <li class="nav-item"><a class="nav-link " href="#">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Company</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Sector</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Product</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Career</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+                        <li class="nav-item">
+                            <button class="button2 btn btn-primary me">Get a Quote <i
+                                    class="bi bi-arrow-right"></i></button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </section>
+
+    <section id="INTRO">
+        <div class="container-fluid bg-img">
+            <div class="blue-clip-2"></div>
+            <div class="image-owl-2"></div>
+            <div class="title">
+                <p>
+                    <span class=" fs-1">Good People, </span>
+                    <span class="h1">Great Engineering</span>
+                </p>
+                <p class="pt-1">
+                    We would like to introduce ourself as a manufacturer & exporter of feed machineries &
+                    accomplishing turnkey projects & spares production for countrywide cattle.
+                </p>
+                <button class="btn btn-primary rounded-pill mt-3">Read More <i class="bi bi-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section id="ABOUT" class="py-5">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <div class="col-lg-6">
+                    <!-- new wrapper: position-relative so center-icon is inside same box as the 4 images -->
+                    <div class="image-grid position-relative">
+                        <div class="row g-3">
+                            <div class="col-6">
+                                <img src="./Assets/fac1.jpg" class="img-fluid rounded-4 fac1clip" alt="Image 1">
+                            </div>
+                            <div class="col-6">
+                                <img src="./Assets/fac2.jpg" class="img-fluid rounded-4 fac2clip" alt="Image 2">
+                            </div>
+                            <div class="col-6">
+                                <img src="./Assets/fac3.jpg" class="img-fluid rounded-4 fac3clip" alt="Image 3">
+                            </div>
+                            <div class="col-6">
+                                <img src="./Assets/fac4.jpg" class="img-fluid rounded-4 fac4clip" alt="Image 4">
+                            </div>
+                        </div>
+
+                        <div class="center-icon">
+                            <i class="bi bi-gear-fill text-primary fs-1"></i>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-lg-6">
+                    <h2 class="fw-bold">About Us</h2>
+                    <p class="text-muted">
+                        We would like to introduce ourself as a manufacturer & exporter of feed plant, Feed Machineries
+                        &
+                        accomplishing Turnkey projects & spares production for country wide cattle, Poultry and Aqua
+                        feed
+                        plants as well as in abroad too. The company is established in 1998 and since then, it has been
+                        serving to Feed Plants and other engineering and fabricated industries with commitment and
+                        perfection.
+                        We manufacture and market our product under the brand name of <b>"MACHANIC"</b>.
+                    </p>
+                    <button class="btn btn-primary rounded-pill mt-3">
+                        Read More <i class="bi bi-arrow-right"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="SECTOR" class="car-bg py-5">
+        <div>
+            <p class="fs-2 text-center">Our <b>Sector</b></p>
+        </div>
+
+        <div id="sectorCarousel" class="container carousel slide mt-3" data-bs-ride="carousel">
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <div class="row g-3 justify-content-center">
+                        <div class="col-md-4">
+                            <div class="card border-0">
+                                <img src="./Assets/fac2.jpg" class="img-fluid" alt="Animal Feed">
+                                <div class="overlay">Animal Feed</div>
+                                <div class="overlay pt-5"><i class="bi bi-arrow-up-right-circle"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card border-0">
+                                <img src="./Assets/fac3.jpg" class="img-fluid" alt="Factory">
+                                <div class="overlay">Animal Feed</div>
+                                <div class="overlay pt-5"><i class="bi bi-arrow-up-right-circle"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card border-0">
+                                <img src="./Assets/fac4.jpg" class="img-fluid" alt="Factory">
+                                <div class="overlay">Animal Feed</div>
+                                <div class="overlay pt-5"><i class="bi bi-arrow-up-right-circle"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <div class="row g-3 justify-content-center">
+                        <div class="col-md-4">
+                            <div class="card border-0">
+                                <img src="./Assets/fac3.jpg" class="img-fluid" alt="Factory">
+                                <div class="overlay">Animal Feed</div>
+                                <div class="overlay pt-5"><i class="bi bi-arrow-up-right-circle"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card border-0">
+                                <img src="./Assets/fac2.jpg" class="img-fluid" alt="Factory">
+                                <div class="overlay">Animal Feed</div>
+                                <div class="overlay pt-5"><i class="bi bi-arrow-up-right-circle"></i></div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card border-0">
+                                <img src="./Assets/fac1.jpg" class="img-fluid" alt="Factory">
+                                <div class="overlay">Animal Feed</div>
+                                <div class="overlay pt-5"><i class="bi bi-arrow-up-right-circle"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#sectorCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#sectorCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+            <div class="carousel-indicators mt-3">
+                <button type="button" data-bs-target="#sectorCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#sectorCarousel" data-bs-slide-to="1"></button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="PRODUCTS" class="products-bg py-3">
+        <div>
+            <p class="fs-2 text-center text-white pt-4">Our <b>Products</b></p>
+        </div>
+        <div class="container py-4">
+            <div class="row g-0">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <img src="./Assets/fac1.jpg" class="img-height" alt="Image 1">
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <img src="./Assets/fac2.jpg" class="img-height" alt="Image 2">
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <img src="./Assets/fac3.jpg" class="img-height" alt="Image 3">
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                    <img src="./Assets/fac4.jpg" class="img-height" alt="Image 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="PROJECTS" class="bg-white">
+        <div class="container vertical-padding">
+            <div class="row text-center text-md-start">
+                <div
+                    class="col-12 col-sm-6 col-lg-3 d-flex justify-content-center justify-content-md-start mb-4 mb-lg-0">
+                    <div class="blue-block">
+                        <i class="bi bi-rocket-takeoff-fill text-white"></i>
+                    </div>
+                    <div class="d-flex flex-column align-items-center align-items-md-start">
+                        <p class="fs-3 mb-0">272+</p>
+                        <p class="small-text mb-0">PROJECTS</p>
+                    </div>
+                </div>
+
+                <div
+                    class="col-12 col-sm-6 col-lg-3 d-flex justify-content-center justify-content-md-start mb-4 mb-lg-0">
+                    <div class="blue-block">
+                        <i class="bi bi-stars text-white"></i>
+                    </div>
+                    <div class="d-flex flex-column align-items-center align-items-md-start">
+                        <p class="fs-3 mb-0">22</p>
+                        <p class="small-text mb-0">YEARS OF COMBINED EXPERIENCE</p>
+                    </div>
+                </div>
+
+                <div
+                    class="col-12 col-sm-6 col-lg-3 d-flex justify-content-center justify-content-md-start mb-4 mb-lg-0">
+                    <div class="blue-block">
+                        <i class="bi bi-people-fill text-white"></i>
+                    </div>
+                    <div class="d-flex flex-column align-items-center align-items-md-start">
+                        <p class="fs-3 mb-0">40</p>
+                        <p class="small-text mb-0">QUALIFIED STAFF</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3 d-flex justify-content-center justify-content-md-start">
+                    <div class="blue-block">
+                        <i class="bi bi-gear-fill text-white"></i>
+                    </div>
+                    <div class="d-flex flex-column align-items-center align-items-md-start">
+                        <p class="fs-3 mb-0">60</p>
+                        <p class="small-text mb-0">FLEET AND EQUIPMENT</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="TECHSUPPORT" class="techsupport-bg">
+        <div class="py-5 px-3 justify-content-center text-center">
+            <div class="techsupport-header mx-auto">
+                <p class="h1">We Are Provideing 24/7 Technical Support</p>
+                <p class="mt-3 h6">We would like to introduce curself as a manufacturer & exporter of feed
+                    plant, Feed machineries & accomplishing turnkey projects & spares
+                    wide Camtle production for</p>
+            </div>
+            <button class="button2 btn btn-primary me mt-5">Call Now <i class="bi bi-arrow-right"></i></button>
+        </div>
+    </section>
+
+    <section id="VIDEOS" class="py-5 container">
+        <div>
+            <p class="fs-2 text-center">Our <b>Videos</b></p>
+        </div>
+        <div class="swiper mySwiper mt-4">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <iframe class="video-slide" src="https://www.youtube.com/embed/tgbNymZ7vqY">
+                    </iframe>
+                </div>
+                <div class="swiper-slide">
+                    <iframe class="video-slide" src="https://www.youtube.com/embed/2wXYLWz3YEQ?si=w4-c-6-SlNlZVVO6">
+                    </iframe>
+                </div>
+                <div class="swiper-slide">
+                    <iframe class="video-slide" src="https://www.youtube.com/embed/tgbNymZ7vqY">
+                    </iframe>
+                </div>
+                <div class="swiper-slide">
+                    <iframe class="video-slide" src="https://www.youtube.com/embed/2wXYLWz3YEQ?si=w4-c-6-SlNlZVVO6">
+                    </iframe>
+                </div>
+                <div class="swiper-slide">
+                    <iframe class="video-slide" src="https://www.youtube.com/embed/tgbNymZ7vqY">
+                    </iframe>
+                </div>
+                <div class="swiper-slide">
+                    <iframe class="video-slide" src="https://www.youtube.com/embed/2wXYLWz3YEQ?si=w4-c-6-SlNlZVVO6">
+                    </iframe>
+                </div>
+                <div class="swiper-slide">
+                    <iframe class="video-slide" src="https://www.youtube.com/embed/tgbNymZ7vqY">
+                    </iframe>
+                </div>
+                <div class="swiper-slide">
+                    <iframe class="video-slide" src="https://www.youtube.com/embed/2wXYLWz3YEQ?si=w4-c-6-SlNlZVVO6">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./index.js"></script>
+</body>
+
+</html>
